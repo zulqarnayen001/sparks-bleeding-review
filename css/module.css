@@ -1,0 +1,223 @@
+/* Module 2, Bleeding Management: styles for this module's own screens and drawings. Shared kit files stay as they are. */
+
+/* text on red panels */
+.pov .m2-sub { font: 500 22px/1.36 "Johnson Text", Arial, sans-serif; color: #fff; }
+.pov .m2-obs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; color: #fff; }
+.pov .m2-obs li { position: relative; padding-left: 26px; font: 400 22px/1.36 "Johnson Text", Arial, sans-serif; }
+.pov .m2-obs li::before { content: ""; position: absolute; left: 0; top: .5em; width: 11px; height: 11px; background: #fff; }
+.pov .m2-def { color: #fff; }
+.pov .m2-def b { font-weight: 700; }
+
+/* 2.5 benefits */
+
+/* 2.7 the roof and base of the three pillars */
+.pov .m2-roof .roof { fill: #F1EFED; stroke: #000; stroke-width: 2.5; stroke-linejoin: round; }
+.pov .m2-base { background: #000; }
+.pov .tile .m2-or { position: absolute; right: 16px; top: 70px; background: #fff; color: var(--red-dk); }
+.pov .tile.gray .m2-or { background: var(--red); color: #fff; }
+
+/* 2.8 the arrow for a shorter stay */
+.pov .bigrow .m2-arrow svg { width: 96px; height: 84px; display: block; }
+.pov .bigrow.dim .m2-arrow { opacity: .3; }
+
+/* 2.14 factor lists */
+.pov .m2-frows { list-style: none; margin: 0; padding: 0; }
+.pov .m2-frows li { font: 400 23px/1.32 "Johnson Text", Arial, sans-serif; padding: 11px 12px 12px 0; border-bottom: 1px solid #C1BBB3; transition: background .5s, padding .5s, box-shadow .5s; }
+.pov .white .colhd { color: #fff; border-bottom-color: #fff; }
+.pov .white .m2-frows li { color: #fff; border-bottom-color: rgba(255,255,255,.55); }
+.pov .m2-frows li.hl { background: #fff; color: #000; box-shadow: inset 6px 0 0 #000; padding-left: 16px; font-weight: 600; }
+
+/* the cascade drawing (2.13, 2.15, 2.20): boxes and arrows, not anatomy */
+.pov .m2-casc .cbox rect { fill: #fff; stroke: #C1BBB3; stroke-width: 1.5; transition: fill .4s, stroke .4s; }
+.pov .m2-casc .cbox text { fill: #564C47; }
+.pov .m2-casc .cbox .cn { font: 700 17px "Johnson Text", Arial, sans-serif; letter-spacing: .1em; }
+.pov .m2-casc .cbox .cl { font: 700 21px "Johnson Text", Arial, sans-serif; }
+.pov .m2-casc .cbox .cs { font: 500 17px "Johnson Text", Arial, sans-serif; }
+.pov .m2-casc .cbox.seen rect { stroke: #000; stroke-width: 2.5; }
+.pov .m2-casc .cbox.seen text { fill: #000; }
+.pov .m2-casc .cbox.on rect { fill: var(--red); stroke: var(--red); }
+.pov .m2-casc .cbox.on text { fill: #fff; }
+.pov .m2-casc .tick { fill: none; stroke: var(--ok); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.pov .m2-casc .arr { fill: none; stroke: #564C47; stroke-width: 3; }
+.pov .m2-casc .arr.on { stroke: var(--red); stroke-dasharray: 7 6; animation: m2dash 1s linear infinite; }
+.pov .m2-casc .seal rect { fill: #000; }
+.pov .m2-casc .seal text { fill: #000; font: 700 19px "Johnson Text", Arial, sans-serif; }
+@keyframes m2dash { to { stroke-dashoffset: -13; } }
+.pov .sart .m2-casc { position: absolute; inset: 0; }
+.pov .m2-strip .sbox rect { fill: #fff; stroke: #C1BBB3; stroke-width: 1.5; }
+.pov .m2-strip .sbox text { font: 600 17px "Johnson Text", Arial, sans-serif; fill: #564C47; }
+.pov .m2-strip .sbox.on rect { fill: var(--red); stroke: var(--red); }
+.pov .m2-strip .sbox.on text { fill: #fff; }
+.pov .m2-strip .sarr { stroke: #564C47; stroke-width: 2.5; }
+
+/* icons in place of the outlined letter on tiles and in the side of layers */
+.pov .tile .big.icon { -webkit-text-stroke: 0; color: #fff; height: 168px; margin: 4px 0 0; }
+.pov .tile.gray .big.icon { color: var(--red); }
+.pov .tile .big.icon svg { width: 210px; height: 150px; display: block; overflow: visible; }
+.pov .lay-panel .side .big.icon { color: #fff; }
+.pov .lay-panel .side .big.icon svg { width: 210px; height: 150px; display: block; overflow: visible; }
+.pov .ico { fill: none; stroke: currentColor; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.pov .ico .fl { fill: currentColor; stroke: none; }
+.pov .ico .thin { stroke-width: 4; }
+.pov .ico text { fill: currentColor; stroke: none; font: 700 44px "Johnson Text", Arial, sans-serif; }
+.pov .fig .frame.svgfig { background: #F1EFED; }
+.pov .fig .frame.svgfig svg { width: 100%; height: 100%; display: block; }
+.pov .cchart.wide .crow.new { padding-left: 14px; }
+
+/* 2.18 four cards */
+.pov .m2-ncard { padding: 26px 24px 24px; display: flex; flex-direction: column; }
+.pov .m2-ncard.red { background: var(--red); color: #fff; }
+.pov .m2-ncard.gray { background: #F1EFED; color: #000; }
+.pov .m2-ncard .ic { height: 150px; color: inherit; margin-bottom: 10px; }
+.pov .m2-ncard.gray .ic { color: var(--red); }
+.pov .m2-ncard .ic svg { width: 210px; height: 150px; display: block; }
+.pov .m2-ncard .kn { font-size: 44px; color: inherit; margin-top: auto; }
+.pov .m2-ncard.gray .kn { color: var(--red); }
+.pov .m2-ncard b { display: block; font: 700 25px/1.22 "Johnson Text", Arial, sans-serif; border-top: 1.5px solid currentColor; padding-top: 12px; margin-top: 6px; }
+.pov .m2-ncard p { font: 400 22px/1.36 "Johnson Text", Arial, sans-serif; margin-top: 8px; }
+
+/* 2.19 the waveform in the energy layer */
+.pov .m2-wave path { fill: none; stroke: var(--red); stroke-width: 7; stroke-linecap: round; }
+.pov .m2-wave path.base { stroke: #81766F; stroke-width: 2; stroke-dasharray: 6 8; }
+
+/* 2.24 checklist strip */
+.pov .m2-cl { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pov .m2-cl .col { fill: #fff; stroke: #C1BBB3; stroke-width: 1.5; }
+.pov .m2-cl .hb { fill: #E8E6E3; }
+.pov .m2-cl .pa { font: 700 21px "Johnson Text", Arial, sans-serif; fill: #000; }
+.pov .m2-cl .pb { font: 500 17px "Johnson Text", Arial, sans-serif; fill: #3A3532; }
+.pov .m2-cl .bx { fill: none; stroke: #81766F; stroke-width: 2; }
+.pov .m2-cl .ln { stroke: #C1BBB3; stroke-width: 8; stroke-linecap: round; }
+.pov .m2-cl .ln.key { stroke: #81766F; }
+.pov .m2-cl .ph { transition: opacity .4s; }
+.pov .m2-cl[data-cur="0"] .ph0 .hb, .pov .m2-cl[data-cur="1"] .ph1 .hb, .pov .m2-cl[data-cur="2"] .ph2 .hb { fill: var(--red); }
+.pov .m2-cl[data-cur="0"] .ph0 .pa, .pov .m2-cl[data-cur="1"] .ph1 .pa, .pov .m2-cl[data-cur="2"] .ph2 .pa,
+.pov .m2-cl[data-cur="0"] .ph0 .pb, .pov .m2-cl[data-cur="1"] .ph1 .pb, .pov .m2-cl[data-cur="2"] .ph2 .pb { fill: #fff; }
+.pov .m2-cl[data-cur="0"] .ph0 .col, .pov .m2-cl[data-cur="1"] .ph1 .col, .pov .m2-cl[data-cur="2"] .ph2 .col { stroke: var(--red); stroke-width: 3; }
+.pov .m2-cl[data-cur="0"] .ph0 .ln.key, .pov .m2-cl[data-cur="1"] .ph1 .ln.key, .pov .m2-cl[data-cur="2"] .ph2 .ln.key { stroke: var(--red); }
+.pov .sart .m2-next { position: absolute; right: 16px; bottom: 16px; }
+
+/* 2.26 worked example */
+.pov .m2-draw .o { fill: #fff; stroke: #000; stroke-width: 2.5; }
+.pov .m2-draw .w { fill: #fff; stroke: #000; stroke-width: 1.5; }
+.pov .m2-draw .sp { fill: #fff; stroke: #81766F; stroke-width: 2; }
+.pov .m2-draw .ln { stroke: #C1BBB3; stroke-width: 1.5; }
+.pov .m2-draw .rd { font: 700 19px "Johnson Text", Arial, sans-serif; }
+.pov .m2-draw .lv { fill: #D5CFC9; }
+.pov .m2-draw .tk { stroke: #000; stroke-width: 2; }
+.pov .m2-draw .lvl { stroke: var(--red); stroke-width: 3; stroke-dasharray: 6 5; }
+.pov .m2-draw text.sm { font: 700 17px "Johnson Text", Arial, sans-serif; fill: #000; }
+.pov .m2-mcol { display: grid; gap: 8px; }
+.pov .m2-mcol .colhd { margin-bottom: 4px; }
+.pov .m2-rule { font: 500 22px/1.3 "Johnson Text", Arial, sans-serif; }
+.pov .m2-ex { margin-top: 6px; border-top: 1px solid #C1BBB3; padding-top: 8px; }
+.pov .m2-ex .eyebrow { margin: 0 0 4px; font-size: 17px; }
+.pov .m2-ex p { font: 400 22px/1.32 "Johnson Text", Arial, sans-serif; }
+.pov .m2-ex p.res { font: 400 34px/1.1 "Johnson Display", Georgia, serif; color: var(--red-dk); margin-top: 4px; }
+.pov .m2-total { font: 400 40px/1.1 "Johnson Display", Georgia, serif; color: #fff; display: flex; align-items: center; gap: 18px; }
+.pov .m2-time { font-size: 20px; }
+
+/* 2.23 and 2.27 check lists */
+.pov .m2-warm .colhd { margin-bottom: 4px; }
+.pov .m2-warm .ckrow { padding: 9px 0 10px; }
+.pov .m2-warm .ckrow p { font-size: 21px; }
+
+/* 2.29 reporting */
+.pov .m2-quote { font: 400 32px/1.18 "Johnson Display", Georgia, serif; color: #fff; }
+.pov .m2-act b { display: inline; }
+.pov .m2-act span:not(.kn) { display: inline; margin-left: 6px; }
+.pov .m2-when { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.pov .m2-when li { position: relative; padding-left: 26px; font: 400 22px/1.34 "Johnson Text", Arial, sans-serif; }
+.pov .m2-when li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 11px; height: 11px; background: var(--red); }
+/* 2.25 sequence: six long steps, kept above y 650 (the only sequence in this module) */
+.pov .seqcol, .pov .seqpick { top: 132px !important; }
+.pov .seqpick .msg { margin: 6px 0 8px; min-height: 0; padding: 8px 0 8px 12px; }
+.pov .term.seqbtn { min-height: 50px; padding: 6px 16px; margin-bottom: 6px; }
+.pov .term.seqbtn .tx b { line-height: 1.22; }
+
+/* 2.36 and 2.39 */
+.pov .m2-card { width: 312px; height: auto; display: block; box-shadow: 0 6px 22px rgba(0,0,0,.16); background: #fff; }
+.pov .m2-sm { font: 500 20px/1.3 "Johnson Text", Arial, sans-serif; margin-top: 6px; }
+.pov .m2-proto { font: 500 22px/1.36 "Johnson Text", Arial, sans-serif; color: #fff; border-top: 1.5px solid rgba(255,255,255,.8); padding-top: 14px; }
+
+/* 2.21 five rows with long answers */
+.pov .m2-ready .gintro { margin-bottom: 8px; }
+.pov .m2-ready .grow { padding: 6px 0 7px; }
+.pov .m2-ready .grow .res { margin-top: 4px; }
+.pov .m2-ready .grow .seg.wide button { height: 50px; }
+.pov .m2-ready .gdone { position: absolute; top: -84px; right: 0; border-top: 0; padding-top: 0; }
+
+/* layers that carry a drawing beside the text (2.20): tighter spacing so the text column fits */
+.pov .lay-panel .body:has(.svgfig) .txt { gap: 14px; }
+.pov .lay-panel .body:has(.svgfig) ul { gap: 6px; }
+.pov .lay-panel .body:has(.svgfig) .txt h3 { margin-bottom: 6px; padding-top: 10px; }
+.pov .m2-ready .grow { row-gap: 0; }
+.pov .m2-ready .grow > div:first-child { display: contents; }
+.pov .m2-ready .grow b { grid-column: 1; grid-row: 1; }
+.pov .m2-ready .grow .seg { grid-column: 2; grid-row: 1; }
+.pov .m2-ready .grow .res { grid-column: 1 / -1; grid-row: 2; margin-top: 6px; }
+
+/* case card: room for "Temperature" in the label column */
+.pov .cpanel .crow { grid-template-columns: 124px 1fr; }
+
+/* ---------- Audit, Dec 9 ---------- */
+/* 2.2 the study line under the answers */
+.pov .m2-study { border-top: 1.5px solid #000; padding-top: 12px; }
+.pov .m2-study .eyebrow { margin: 0 0 6px; }
+.pov .m2-study p:not(.eyebrow) { font: 400 22px/1.36 "Johnson Text", Arial, sans-serif; }
+
+/* 2.5 a flow from the five benefits to the three outcomes */
+.pov .m2-bflow { display: flex; flex-direction: column; gap: 10px; height: 384px; }
+.pov .m2-bbox { flex: 1 1 0; display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: center; background: #F1EFED; padding: 0 18px; }
+.pov .m2-bbox:last-child { flex-grow: 1.5; }
+.pov .m2-bbox .ck { width: 28px; height: 28px; border-radius: 50%; background: var(--ok); color: #fff; display: grid; place-items: center; }
+.pov .m2-bbox .ck svg { width: 18px; height: 18px; }
+.pov .m2-bbox p { font: 500 22px/1.28 "Johnson Text", Arial, sans-serif; }
+.pov .m2-brk svg { width: 60px; height: 384px; display: block; }
+.pov .m2-brk path { fill: none; stroke: #000; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.pov .m2-outs { height: 332px; display: flex; flex-direction: column; }
+.pov .m2-outs .eyebrow { margin: 0 0 14px; }
+.pov .m2-outs .orow { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: center; border-top: 1.5px solid rgba(255,255,255,.75); padding: 12px 0 14px; color: #fff; flex: 1 1 0; }
+.pov .m2-outs .orow p { font: 400 27px/1.14 "Johnson Display", Georgia, serif; }
+.pov .m2-outs .dn svg { width: 28px; height: 28px; display: block; fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* 2.7 the outline of each pillar, before its tile arrives */
+.pov .m2-ghost { border: 2px dashed #81766F; }
+.pov .m2-ghost span { position: absolute; left: 18px; top: 6px; font: 400 150px/1 "Johnson Display", Georgia, serif; color: transparent; -webkit-text-stroke: 1.5px #81766F; }
+
+/* 2.14 the two lists, and the medications on the cascade */
+.pov .m2-frows li { font-size: 22px; padding: 8px 12px 9px 0; }
+.pov .m2-meds svg { width: 824px; height: 104px; display: block; }
+.pov .m2-meds .sbox rect { fill: #fff; stroke: #81766F; stroke-width: 1.5; transition: fill .4s, stroke .4s; }
+.pov .m2-meds .sbox text { font: 700 19px "Johnson Text", Arial, sans-serif; fill: #3A3532; transition: fill .4s; }
+.pov .m2-meds .sbox.on rect { fill: var(--red); stroke: var(--red); }
+.pov .m2-meds .sbox.on text { fill: #fff; }
+.pov .m2-meds .sarr { fill: none; stroke: #564C47; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.pov .m2-meds .lab { opacity: 0; transition: opacity .4s; }
+.pov .m2-meds .lab.on { opacity: 1; }
+.pov .m2-meds .lab path { stroke: #000; stroke-width: 2.5; }
+.pov .m2-meds .lab text { font: 700 20px "Johnson Text", Arial, sans-serif; fill: #000; }
+
+/* 2.23 the photo and the chart under the markers */
+.pov .m2-chartart { position: absolute; inset: 0; }
+.pov .m2-chartart .ph { position: absolute; left: 0; top: 0; width: 600px; height: 230px; background-size: cover; background-position: 50% 28%; }
+.pov .m2-chartart .m2-chart { position: absolute; left: 0; top: 230px; width: 600px; height: 490px; }
+.pov .m2-chart svg { width: 600px; height: 490px; display: block; }
+.pov .m2-chart .ct { font: 700 19px "Johnson Text", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; fill: #000; }
+.pov .m2-chart .cell rect { fill: #fff; stroke: #C1BBB3; stroke-width: 1.5; transition: stroke .4s, stroke-width .4s; }
+.pov .m2-chart .cell text { font: 700 20px "Johnson Text", Arial, sans-serif; fill: #564C47; transition: fill .4s; }
+.pov .m2-chart .cell .ln { fill: none; stroke: #D5CFC9; stroke-width: 8; stroke-linecap: round; transition: stroke .4s; }
+.pov .m2-chart .cell.on rect { stroke: var(--red); stroke-width: 3; }
+.pov .m2-chart .cell.on text { fill: #000; }
+.pov .m2-chart .cell.on .ln.key { stroke: var(--red); }
+.pov .m2-chart .cell.on .ln { stroke: #A39992; }
+
+/* 2.36 John's outcome, the five actions and the job aid */
+.pov .m2-out { padding: 0; }
+.pov .m2-out .orow { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: baseline; border-top: 1.5px solid #000; padding: 10px 0 12px; }
+.pov .m2-out .orow b { font: 700 19px/1.3 "Johnson Text", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--red-dk); }
+.pov .m2-out .orow span { font: 500 22px/1.32 "Johnson Text", Arial, sans-serif; }
+.pov .m2-deb .eyebrow { margin: 0 0 8px; }
+.pov .m2-deb .krow.slim { grid-template-columns: 60px 1fr; padding: 7px 0 9px; align-items: center; }
+.pov .m2-deb .krow.slim .kn { font-size: 36px; }
+.pov .m2-card { width: 144px; }

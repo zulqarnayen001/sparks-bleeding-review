@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>S.P.A.R.K.S. (review build)</title>
+<meta name="description" content="Review build of a S.P.A.R.K.S. module for OR nurses.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/player.css">
+<link rel="stylesheet" href="css/slides.css">
+<link rel="stylesheet" href="css/kit.css">
+<link rel="stylesheet" href="css/module.css">
+</head>
+<body>
+
+<button class="pl-skip" id="bSkip" type="button">Skip to the slide</button>
+<div class="pl" id="pl">
+  <div class="pl-top">
+    <button class="pl-btn" id="bSide" type="button" aria-expanded="false" aria-controls="side" aria-label="Menu and transcript"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <img class="pl-logo" src="assets/img/jnj-medtech-red.png" alt="Johnson &amp; Johnson MedTech">
+    <div class="pl-title" id="plTitle">S.P.A.R.K.S.</div>
+    <span class="pl-count" id="plCount" aria-live="polite"></span>
+    <a class="pl-btn pl-link" id="bAid" href="#" target="_blank" rel="noopener" hidden>Job aid</a>
+    <button class="pl-btn" id="bRes" type="button" aria-expanded="false" aria-controls="drawer">Review notes</button>
+  </div>
+  <div class="pl-mid" id="plMid" role="main">
+    <div class="stage-box" id="stageBox"><div class="stage pov" id="stage" role="region" tabindex="-1"></div><div class="sl-cc" id="slCC" aria-hidden="true" hidden><span></span></div></div>
+  </div>
+  <div class="pl-bot" role="toolbar" aria-label="Player controls">
+    <button class="pl-btn pl-play" id="bPlay" type="button" aria-label="Play"></button>
+    <div class="pl-seekwrap">
+      <input class="pl-seek" id="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="Slide timeline">
+      <span class="pl-time" aria-hidden="true"><b id="tElap">0:00</b> / <span id="tDur">0:00</span></span>
+    </div>
+    <button class="pl-btn" id="bReplay" type="button" aria-label="Replay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></svg></button>
+    <button class="pl-btn" id="bCC" type="button" aria-pressed="true" aria-label="Closed captions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M10.5 10.2a2.3 2.3 0 1 0 0 3.6M17 10.2a2.3 2.3 0 1 0 0 3.6" stroke-linecap="round"/></svg></button>
+    <span class="pl-anchor">
+      <button class="pl-btn" id="bSet" type="button" aria-expanded="false" aria-controls="setMenu" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2.8v2.4M12 18.8v2.4M4.2 7.5l2.1 1.2M17.7 15.3l2.1 1.2M4.2 16.5l2.1-1.2M17.7 8.7l2.1-1.2" stroke-linecap="round"/></svg></button>
+      <div class="pl-pop set" id="setMenu" role="dialog" aria-label="Settings" hidden></div>
+    </span>
+    <span class="pl-anchor">
+      <button class="pl-btn" id="bVol" type="button" aria-expanded="false" aria-controls="volPop" aria-label="Volume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path id="volWave" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg></button>
+      <div class="pl-pop vol" id="volPop" hidden>
+        <input id="vol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Narration volume">
+        <button id="bMute" type="button" aria-pressed="false">Mute</button>
+      </div>
+    </span>
+    <span class="pl-anchor nav">
+      <button class="pl-nav" id="bPrev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6l-6 6 6 6"/></svg>Prev</button>
+      <button class="pl-nav next" id="bNext" type="button" aria-label="Next slide" aria-describedby="gateTip">Next<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"/></svg></button>
+      <span class="pl-tip" id="gateTip" role="status" hidden></span>
+    </span>
+    <button class="pl-btn" id="bFull" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+</div>
+<aside class="pl-side" id="side" aria-label="Menu and transcript">
+  <div class="ttl" id="plSideTtl"></div>
+  <div class="pl-tabs" role="tablist">
+    <button type="button" role="tab" id="tMenu" aria-selected="true" aria-controls="pMenu">Menu</button>
+    <button type="button" role="tab" id="tTr" aria-selected="false" aria-controls="pTr">Transcript</button>
+  </div>
+  <div class="pl-pane" id="pMenu" role="tabpanel" aria-labelledby="tMenu"></div>
+  <div class="pl-pane" id="pTr" role="tabpanel" aria-labelledby="tTr" hidden></div>
+</aside>
+<aside class="drawer" id="drawer" aria-label="Review notes" aria-hidden="true"></aside>
+
+<script src="js/kit.js"></script>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/sb.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/module.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/slides-1.js"></script>
+<script src="js/slides-2.js"></script>
+<script src="js/slides-3.js"></script>
+<script src="js/player.js"></script>
+</body>
+</html>
